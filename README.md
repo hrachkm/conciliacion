@@ -22,12 +22,14 @@ Para que el agente de conciliación funcione, necesitas una clave de API de Gemi
 
 ## Claves de API y credenciales de la base de datos
 Para conectarte a la base de datos PostgreSQL utilizando gestores visuales como **TablePlus** o **pgAdmin**, utiliza las credenciales que se encuentran definidas en tu archivo `.env` (generalmente host local, puerto 5432, usuario y contraseña allí provistos).
+```bash
     - DB_HOST=localhost
     - DB_PORT=5445
     - DB_USERNAME=conciliation
     - DB_PASSWORD=conciliation2026
     - DB_DATABASE=conciliation
     - GEMINI_API_KEY=AIzaSyCJXkb46gU6wqL04ZymB6gtP2-RA4DCHoM
+```
 Puede crear un .env, copiar y pegar esta informacion o a partir del .env.example puede crearlo
 
 ## Ejecutar las migraciones de la base de datos
