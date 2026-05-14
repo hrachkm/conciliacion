@@ -52,7 +52,7 @@ $ yarn run start:prod
 ```
 
 ## Ejecutar el seeder
-Finalmente, con la aplicación en ejecución (`yarn run start:dev`), debes llamar al endpoint asignado para poblar la base de datos con los datos iniciales necesarios para probar la conciliación (por ejemplo, enviando una petición HTTP al endpoint de seed correspondiente) ejecutando el endpoint `http://localhost:3000/seeder/seed`.
+Finalmente, con la aplicación en ejecución (`yarn run start:dev`), debes llamar al endpoint asignado `http://localhost:3000/seeder/seed` para poblar la base de datos con los datos iniciales necesarios para probar la conciliación (por ejemplo, enviando una petición HTTP al endpoint de seed correspondiente).
 
 ## Pruebas del Endpoint de Conciliación
 Para probar la funcionalidad de conciliación de documentos, se recomienda utilizar herramientas cliente HTTP como **Postman** o **Insomnia**. Sigue estos pasos:
