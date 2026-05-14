@@ -1,0 +1,28 @@
+services:
+  database:
+    image: postgres:13.22-alpine3.22
+    container_name: conciliation-products
+    ports:
+      - 5445:5432
+    environment:
+      - POSTGRES_USER=conciliation
+      - POSTGRES_PASSWORD=conciliation2026
+      - POSTGRES_DB=conciliation
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+  pgAdmin:
+    image: dpage/pgadmin4:9.7.0
+    container_name: pgAdminConciliation
+    depends_on:
+      - database
+    ports:
+      - 9095:80
+    environment:
+      - PGADMIN_DEFAULT_EMAIL=conciliation@google.com
+      - PGADMIN_DEFAULT_PASSWORD=conciliation2026
+    volumes:
+      - ./pgadmin:/var/lib/pgadmin
+      - ./pgadmin:/certs/server.cert
+      - ./pgadmin:/certs/server.key
+      - ./pgadmin:/pgadmin4/servers.json
+    

@@ -1,0 +1,1547 @@
+{
+  "id": 2,
+  "title": "Compra anual de insumos de mantenimiento y operaciones",
+  "conciliationCode": "REQ-MOP-2026-001",
+  "items": [
+    {
+      "id": 7,
+      "description": "Cable unipolar 1.5mm2 rojo",
+      "quantity": "1000.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 8,
+      "description": "Cable unipolar 1.5mm2 azul",
+      "quantity": "1000.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 9,
+      "description": "Cable unipolar 1.5mm2 verde amarillo",
+      "quantity": "800.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 10,
+      "description": "Cable unipolar 1.5mm2 negro",
+      "quantity": "800.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 11,
+      "description": "Cable unipolar 2.5mm2 rojo",
+      "quantity": "1500.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 12,
+      "description": "Cable unipolar 2.5mm2 azul",
+      "quantity": "1500.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 13,
+      "description": "Cable unipolar 2.5mm2 verde amarillo",
+      "quantity": "1200.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 14,
+      "description": "Cable unipolar 2.5mm2 negro",
+      "quantity": "1200.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 15,
+      "description": "Cable unipolar 4mm2 rojo",
+      "quantity": "800.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 16,
+      "description": "Cable unipolar 4mm2 azul",
+      "quantity": "800.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 17,
+      "description": "Cable unipolar 4mm2 verde amarillo",
+      "quantity": "600.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 18,
+      "description": "Canaleta PVC 20x10 blanca",
+      "quantity": "300.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 19,
+      "description": "Canaleta PVC 40x20 blanca",
+      "quantity": "200.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 20,
+      "description": "Caja derivacion PVC 10x10",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 21,
+      "description": "Caja estanca IP65",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 22,
+      "description": "Llave termomagnetica bipolar 10A",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 23,
+      "description": "Llave termomagnetica bipolar 16A",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 24,
+      "description": "Llave termomagnetica bipolar 25A",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 25,
+      "description": "Llave termomagnetica bipolar 32A",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 26,
+      "description": "Disyuntor diferencial bipolar 25A 30mA",
+      "quantity": "35.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 27,
+      "description": "Disyuntor diferencial bipolar 40A 30mA",
+      "quantity": "25.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 28,
+      "description": "Tomacorriente doble 10A blanco",
+      "quantity": "250.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 29,
+      "description": "Tomacorriente industrial 16A",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 30,
+      "description": "Ficha macho 10A",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 31,
+      "description": "Ficha hembra 10A",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 32,
+      "description": "Prolongador electrico 10m",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 33,
+      "description": "Zapatilla electrica 6 tomas",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 34,
+      "description": "Cinta aisladora negra",
+      "quantity": "300.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 35,
+      "description": "Cinta aisladora roja",
+      "quantity": "80.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 36,
+      "description": "Precinto plastico 200mm",
+      "quantity": "200.00",
+      "unit": "bolsa",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 37,
+      "description": "Precinto plastico 300mm",
+      "quantity": "150.00",
+      "unit": "bolsa",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 38,
+      "description": "Bornera 12 polos 10mm",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 39,
+      "description": "Terminal ojal aislado rojo",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 40,
+      "description": "Terminal pala aislado azul",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 41,
+      "description": "Multimetro digital basico",
+      "quantity": "12.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 42,
+      "description": "Tubo LED T8 18W luz fria",
+      "quantity": "500.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 43,
+      "description": "Panel LED 60x60 40W",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 44,
+      "description": "Lampara LED E27 12W",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 45,
+      "description": "Lampara LED E27 18W",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 46,
+      "description": "Reflector LED exterior 100W IP65",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 47,
+      "description": "Sensor movimiento pared",
+      "quantity": "70.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 48,
+      "description": "Fotocelula exterior",
+      "quantity": "50.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 49,
+      "description": "Porta lampara E27",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 50,
+      "description": "Driver panel LED 40W",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 51,
+      "description": "Aplique emergencia LED",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 52,
+      "description": "Cartel salida emergencia LED",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 53,
+      "description": "Cinta LED 12V 5m",
+      "quantity": "40.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 54,
+      "description": "Fuente switching 12V 5A",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 55,
+      "description": "Tubo corrugado liviano 3/4",
+      "quantity": "500.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 56,
+      "description": "Tubo corrugado pesado 1 pulgada",
+      "quantity": "300.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 57,
+      "description": "Conector corrugado 3/4",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 58,
+      "description": "Conector corrugado 1 pulgada",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 59,
+      "description": "Cable taller 3x2.5mm2",
+      "quantity": "300.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 60,
+      "description": "Interruptor simple embutir",
+      "quantity": "180.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 61,
+      "description": "Interruptor doble embutir",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 62,
+      "description": "Cano PVC agua 1/2",
+      "quantity": "300.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 63,
+      "description": "Cano PVC agua 3/4",
+      "quantity": "250.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 64,
+      "description": "Cano PVC agua 1 pulgada",
+      "quantity": "150.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 65,
+      "description": "Codo PVC 1/2",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 66,
+      "description": "Codo PVC 3/4",
+      "quantity": "250.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 67,
+      "description": "Tee PVC 1/2",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 68,
+      "description": "Tee PVC 3/4",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 69,
+      "description": "Union doble PVC 1/2",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 70,
+      "description": "Union doble PVC 3/4",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 71,
+      "description": "Valvula esferica 1/2",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 72,
+      "description": "Valvula esferica 3/4",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 73,
+      "description": "Flexible sanitario 40cm",
+      "quantity": "180.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 74,
+      "description": "Flexible sanitario 60cm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 75,
+      "description": "Canilla lavatorio cierre ceramico",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 76,
+      "description": "Canilla servicio bronce 1/2",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 77,
+      "description": "Sifon plastico lavatorio",
+      "quantity": "90.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 78,
+      "description": "Flotante deposito inodoro",
+      "quantity": "70.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 79,
+      "description": "Kit reparacion mochila inodoro",
+      "quantity": "80.00",
+      "unit": "kit",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 80,
+      "description": "Sellador roscas anaerobico",
+      "quantity": "60.00",
+      "unit": "tubo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 81,
+      "description": "Cinta teflon",
+      "quantity": "300.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 82,
+      "description": "Adhesivo PVC 125ml",
+      "quantity": "100.00",
+      "unit": "pomo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 83,
+      "description": "Limpiador PVC 125ml",
+      "quantity": "80.00",
+      "unit": "pomo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 84,
+      "description": "Rejilla piso acero inoxidable",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 85,
+      "description": "Tapa inspeccion PVC",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 86,
+      "description": "Manguera reforzada 3/4",
+      "quantity": "400.00",
+      "unit": "metro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 87,
+      "description": "Tornillo autoperforante 8x1",
+      "quantity": "5000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 88,
+      "description": "Tornillo autoperforante 8x1.5",
+      "quantity": "5000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 89,
+      "description": "Tornillo madera 6x1",
+      "quantity": "4000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 90,
+      "description": "Tornillo madera 8x2",
+      "quantity": "4000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 91,
+      "description": "Tarugo nylon 6mm",
+      "quantity": "6000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 92,
+      "description": "Tarugo nylon 8mm",
+      "quantity": "6000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 93,
+      "description": "Tarugo nylon 10mm",
+      "quantity": "3000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 94,
+      "description": "Arandela plana 1/4",
+      "quantity": "5000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 95,
+      "description": "Tuerca hexagonal 1/4",
+      "quantity": "5000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 96,
+      "description": "Varilla roscada 1/4",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 97,
+      "description": "Varilla roscada 3/8",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 98,
+      "description": "Remache pop 4mm",
+      "quantity": "4000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 99,
+      "description": "Abrazadera metalica 1/2",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 100,
+      "description": "Abrazadera metalica 3/4",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 101,
+      "description": "Abrazadera omega 3/4",
+      "quantity": "800.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 102,
+      "description": "Broca HSS 4mm",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 103,
+      "description": "Broca HSS 6mm",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 104,
+      "description": "Broca HSS 8mm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 105,
+      "description": "Broca pared 6mm",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 106,
+      "description": "Broca pared 8mm",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 107,
+      "description": "Disco corte metal 115mm",
+      "quantity": "400.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 108,
+      "description": "Disco desbaste metal 115mm",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 109,
+      "description": "Disco corte inoxidable 115mm",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 110,
+      "description": "Hoja sierra manual 24T",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 111,
+      "description": "Lija al agua grano 120",
+      "quantity": "500.00",
+      "unit": "hoja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 112,
+      "description": "Lija al agua grano 220",
+      "quantity": "500.00",
+      "unit": "hoja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 113,
+      "description": "Lija madera grano 80",
+      "quantity": "300.00",
+      "unit": "hoja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 114,
+      "description": "Bisagra comun 2 pulgadas",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 115,
+      "description": "Bisagra comun 3 pulgadas",
+      "quantity": "250.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 116,
+      "description": "Candado 40mm",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 117,
+      "description": "Candado 50mm",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 118,
+      "description": "Cierre pasador zincado",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 119,
+      "description": "Rueda giratoria 50mm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 120,
+      "description": "Rueda fija 50mm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 121,
+      "description": "Escuadra metalica 100x100",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 122,
+      "description": "Pintura latex interior blanca 20L",
+      "quantity": "80.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 123,
+      "description": "Pintura latex interior gris claro 20L",
+      "quantity": "30.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 124,
+      "description": "Esmalte sintetico blanco 4L",
+      "quantity": "80.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 125,
+      "description": "Esmalte sintetico negro 4L",
+      "quantity": "50.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 126,
+      "description": "Esmalte sintetico amarillo seguridad 4L",
+      "quantity": "40.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 127,
+      "description": "Esmalte sintetico rojo seguridad 4L",
+      "quantity": "30.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 128,
+      "description": "Pintura demarcacion amarilla 10L",
+      "quantity": "40.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 129,
+      "description": "Antioxido convertidor gris 4L",
+      "quantity": "60.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 130,
+      "description": "Enduido interior 20kg",
+      "quantity": "50.00",
+      "unit": "balde",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 131,
+      "description": "Masilla plastica multiuso 1kg",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 132,
+      "description": "Sellador siliconado transparente 280ml",
+      "quantity": "200.00",
+      "unit": "cartucho",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 133,
+      "description": "Sellador siliconado blanco 280ml",
+      "quantity": "200.00",
+      "unit": "cartucho",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 134,
+      "description": "Adhesivo montaje 300ml",
+      "quantity": "120.00",
+      "unit": "cartucho",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 135,
+      "description": "Pegamento contacto 1L",
+      "quantity": "70.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 136,
+      "description": "Aerosol lubricante multiuso 400ml",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 137,
+      "description": "Desengrasante industrial 5L",
+      "quantity": "100.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 138,
+      "description": "Alcohol isopropilico 1L",
+      "quantity": "120.00",
+      "unit": "litro",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 139,
+      "description": "Removedor pintura gel 1L",
+      "quantity": "30.00",
+      "unit": "lata",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 140,
+      "description": "Pincel 2 pulgadas",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 141,
+      "description": "Pincel 3 pulgadas",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 142,
+      "description": "Rodillo lana 22cm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 143,
+      "description": "Bandeja pintura plastica",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 144,
+      "description": "Cinta enmascarar 24mm",
+      "quantity": "500.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 145,
+      "description": "Cinta enmascarar 48mm",
+      "quantity": "400.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 146,
+      "description": "Nylon cobertura 4x5m",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 147,
+      "description": "Detergente concentrado 5L",
+      "quantity": "120.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 148,
+      "description": "Lavandina 5L",
+      "quantity": "200.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 149,
+      "description": "Limpiador desinfectante 5L",
+      "quantity": "160.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 150,
+      "description": "Limpiavidrios 5L",
+      "quantity": "80.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 151,
+      "description": "Desengrasante cocina 5L",
+      "quantity": "80.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 152,
+      "description": "Jabon liquido manos 5L",
+      "quantity": "150.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 153,
+      "description": "Alcohol en gel 5L",
+      "quantity": "120.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 154,
+      "description": "Papel higienico industrial 300m",
+      "quantity": "600.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 155,
+      "description": "Toalla papel interfoliada",
+      "quantity": "300.00",
+      "unit": "caja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 156,
+      "description": "Bolsa residuos negra 60x90",
+      "quantity": "1000.00",
+      "unit": "paquete",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 157,
+      "description": "Bolsa residuos consorcio 80x110",
+      "quantity": "800.00",
+      "unit": "paquete",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 158,
+      "description": "Trapo piso algodon",
+      "quantity": "500.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 159,
+      "description": "Repuesto mopa microfibra",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 160,
+      "description": "Cabo aluminio 1.4m",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 161,
+      "description": "Escoba interior",
+      "quantity": "180.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 162,
+      "description": "Escoba exterior dura",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 163,
+      "description": "Secador piso goma 50cm",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 164,
+      "description": "Balde plastico 12L",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 165,
+      "description": "Pulverizador manual 1L",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 166,
+      "description": "Guante limpieza latex talle M",
+      "quantity": "300.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 167,
+      "description": "Guante limpieza latex talle L",
+      "quantity": "300.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 168,
+      "description": "Esponja abrasiva",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 169,
+      "description": "Fibra verde limpieza",
+      "quantity": "1000.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 170,
+      "description": "Cera piso alto transito 5L",
+      "quantity": "80.00",
+      "unit": "bidon",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 171,
+      "description": "Desodorante ambiente aerosol 360ml",
+      "quantity": "300.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 172,
+      "description": "Guante moteado talle M",
+      "quantity": "600.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 173,
+      "description": "Guante moteado talle L",
+      "quantity": "600.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 174,
+      "description": "Guante nitrilo descartable talle M",
+      "quantity": "200.00",
+      "unit": "caja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 175,
+      "description": "Guante nitrilo descartable talle L",
+      "quantity": "200.00",
+      "unit": "caja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 176,
+      "description": "Guante cuero descarne",
+      "quantity": "300.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 177,
+      "description": "Anteojo seguridad transparente",
+      "quantity": "400.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 178,
+      "description": "Anteojo seguridad gris",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 179,
+      "description": "Protector auditivo tipo copa",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 180,
+      "description": "Protector auditivo endoaural descartable",
+      "quantity": "300.00",
+      "unit": "caja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 181,
+      "description": "Casco seguridad blanco",
+      "quantity": "120.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 182,
+      "description": "Casco seguridad amarillo",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 183,
+      "description": "Barbijo descartable triple capa",
+      "quantity": "300.00",
+      "unit": "caja",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 184,
+      "description": "Respirador media cara",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 185,
+      "description": "Filtro respirador particulas P100",
+      "quantity": "120.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 186,
+      "description": "Chaleco reflectivo talle M",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 187,
+      "description": "Chaleco reflectivo talle L",
+      "quantity": "150.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 188,
+      "description": "Zapato seguridad talle 39",
+      "quantity": "30.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 189,
+      "description": "Zapato seguridad talle 40",
+      "quantity": "40.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 190,
+      "description": "Zapato seguridad talle 41",
+      "quantity": "50.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 191,
+      "description": "Zapato seguridad talle 42",
+      "quantity": "50.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 192,
+      "description": "Zapato seguridad talle 43",
+      "quantity": "40.00",
+      "unit": "par",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 193,
+      "description": "Botiquin primeros auxilios",
+      "quantity": "20.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 194,
+      "description": "Recarga botiquin completa",
+      "quantity": "40.00",
+      "unit": "kit",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 195,
+      "description": "Cinta peligro amarillo negro",
+      "quantity": "300.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 196,
+      "description": "Cono vial reflectivo 70cm",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 197,
+      "description": "Destornillador plano 4mm",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 198,
+      "description": "Destornillador plano 6mm",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 199,
+      "description": "Destornillador Phillips PH1",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 200,
+      "description": "Destornillador Phillips PH2",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 201,
+      "description": "Alicate corte diagonal",
+      "quantity": "50.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 202,
+      "description": "Pinza universal",
+      "quantity": "50.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 203,
+      "description": "Pinza punta",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 204,
+      "description": "Llave francesa 8 pulgadas",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 205,
+      "description": "Llave francesa 12 pulgadas",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 206,
+      "description": "Juego llaves combinadas 8 a 19mm",
+      "quantity": "25.00",
+      "unit": "set",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 207,
+      "description": "Juego llaves Allen metricas",
+      "quantity": "30.00",
+      "unit": "set",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 208,
+      "description": "Martillo carpintero 16oz",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 209,
+      "description": "Maza goma 500g",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 210,
+      "description": "Cutter reforzado",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 211,
+      "description": "Repuesto hoja cutter 18mm",
+      "quantity": "300.00",
+      "unit": "pack",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 212,
+      "description": "Cinta metrica 5m",
+      "quantity": "80.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 213,
+      "description": "Nivel aluminio 60cm",
+      "quantity": "25.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 214,
+      "description": "Pistola silicona manual",
+      "quantity": "30.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 215,
+      "description": "Taladro percutor 650W",
+      "quantity": "12.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 216,
+      "description": "Amoladora angular 115mm",
+      "quantity": "12.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 217,
+      "description": "Atornillador bateria 18V",
+      "quantity": "10.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 218,
+      "description": "Bateria adicional 18V",
+      "quantity": "10.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 219,
+      "description": "Cargador bateria 18V",
+      "quantity": "6.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 220,
+      "description": "Escalera tijera aluminio 6 escalones",
+      "quantity": "12.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 221,
+      "description": "Escalera extensible aluminio 24 escalones",
+      "quantity": "6.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 222,
+      "description": "Caja herramientas plastica 20 pulgadas",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 223,
+      "description": "Carro portaherramientas 7 cajones",
+      "quantity": "6.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 224,
+      "description": "Linterna LED recargable",
+      "quantity": "60.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 225,
+      "description": "Prolongador industrial 25m",
+      "quantity": "20.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    },
+    {
+      "id": 226,
+      "description": "Soldador electrico 40W",
+      "quantity": "20.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-MOP-2026-001"
+    }
+  ]
+}

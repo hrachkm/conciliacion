@@ -1,0 +1,62 @@
+{
+  "id": 1,
+  "requestId": "REQ-OFI-2026-001",
+  "title": "Compra puntual de insumos administrativos",
+  "conciliationCode": "REQ-OFI-2026-001",
+  "items": [
+    {
+      "id": 1,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "1",
+      "description": "Resma papel A4 75g",
+      "quantity": "100.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-OFI-2026-001"
+    },
+    {
+      "id": 2,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "2",
+      "description": "Boligrafo azul",
+      "quantity": "500.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-OFI-2026-001"
+    },
+    {
+      "id": 3,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "3",
+      "description": "Carpeta plastica A4",
+      "quantity": "200.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-OFI-2026-001"
+    },
+    {
+      "id": 4,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "4",
+      "description": "Marcador permanente negro",
+      "quantity": "50.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-OFI-2026-001"
+    },
+    {
+      "id": 5,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "5",
+      "description": "Cinta adhesiva transparente 48mm",
+      "quantity": "100.00",
+      "unit": "rollo",
+      "conciliationCode": "REQ-OFI-2026-001"
+    },
+    {
+      "id": 6,
+      "requestId": "REQ-OFI-2026-001",
+      "itemId": "6",
+      "description": "Cuaderno tapa dura A4",
+      "quantity": "40.00",
+      "unit": "unidad",
+      "conciliationCode": "REQ-OFI-2026-001"
+    }
+  ]
+}
